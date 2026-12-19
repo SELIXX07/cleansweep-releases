@@ -1,8 +1,25 @@
-# CleanSweep — System Cleaner (Beta)
+<p align="center">
+  <img src="screenshots/logo.png" alt="CleanSweep Logo" width="84" />
+</p>
 
-Safe, fast Windows system cleaner, preloaded disk space analyzer, and full-PC app uninstaller by **MapMyBizz**.
+<h1 align="center">CleanSweep — System Cleaner (Beta)</h1>
+
+<p align="center">
+  Safe, fast Windows system cleaner, preloaded disk space analyzer, and full-PC app uninstaller by <strong>MapMyBizz</strong>.
+</p>
 
 > **Beta notice:** CleanSweep `v1.2.2` is currently in Beta. Always review preview lists before confirming deletions — especially Windows Registry entries and manual-review folders.
+
+## Screenshots
+
+### Light Mode (Default — Porcelain Studio)
+![CleanSweep Light Mode System Overview](screenshots/01_overview_light_1920x1080.png)
+
+### Dark Mode (Deep Obsidian)
+![CleanSweep Dark Mode System Overview](screenshots/02_overview_dark_1920x1080.png)
+
+### Settings, Exclusions & Customization
+![CleanSweep Settings and Exclusions](screenshots/03_settings_dark_1920x1080.png)
 
 ## Download
 Download the latest installer from the **[Releases](https://github.com/SELIXX07/cleansweep-releases/releases/latest)** page:
